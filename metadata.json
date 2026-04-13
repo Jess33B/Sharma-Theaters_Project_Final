@@ -1,0 +1,5 @@
+{
+  "name": "MovieBook",
+  "description": "A comprehensive movie ticket booking system with real-time seat selection, user authentication, and admin management.",
+  "requestFramePermissions": []
+}
